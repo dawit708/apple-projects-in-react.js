@@ -1,0 +1,91 @@
+
+.inner-grid {
+    display: flex;
+    gap: 12px; /* Gap between the two boxes */
+    padding: 0 12px;
+    background-color: #fff;
+}
+
+.grid-box {
+    flex: 1; /* Both boxes take 50% width */
+    height: 580px; /* Standard Apple Grid Height */
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+    background-color: #fbfbfd;
+}
+
+/* Fix for overlapping: This container keeps text at the top */
+.box-content {
+    padding-top: 50px;
+    z-index: 2; /* Ensures text stays above background images */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Logo & Image Sizing */
+.brand-logo-small {
+    height: 30px;
+    margin-bottom: 10px;
+}
+
+.promo-logo {
+    height: 22px;
+    margin-bottom: 15px;
+}
+
+/* TV Section Specific (Background Image) */
+.tv-section {
+    background-image: url('../images/apple-tv-background.jpg');
+    background-size: cover;
+    background-position: center bottom;
+}
+
+/* AirPods Section Specific (Black Theme) */
+.airpods-section {
+    background-color: #000;
+    color: white;
+}
+
+.product-name {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.product-tagline {
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+/* Fixing AirPods large height/image */
+.bottom-image-wrap {
+    width: 100%;
+    margin-top: auto; /* Pushes the image to the very bottom */
+}
+
+.bottom-image-wrap img {
+    width: 100%;
+    max-width: 350px; /* Prevents image from becoming too large */
+    display: block;
+    margin: 0 auto;
+}
+
+.cta-links a {
+    color: #06c;
+    text-decoration: none;
+    font-size: 25px;
+    margin: 0 15px;
+}
+
+.airpods-section .cta-links a {
+    color: #2997ff; /* Lighter blue for black background */
+}
+
+.cta-links a:hover {
+    text-decoration: underline;
+}

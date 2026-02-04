@@ -1,0 +1,31 @@
+.iphone12{
+    text-align: center;
+    padding-top: 50px;
+}
+.iphone12 h1,h4,h5{
+   
+    font-size: 28px;
+    padding-top: 10px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    display: flex;
+}
+.iphone12 a:hover{
+    background-color:blue;
+}
+.iphone12 a{
+text-decoration: none;
+font-size: 28px;
+}
+.imgiphone12{
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    img{width:100%; max-width:100%; height:auto;} 
+
+}

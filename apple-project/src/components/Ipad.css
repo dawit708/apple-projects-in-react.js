@@ -1,0 +1,65 @@
+
+.grid-wrapper {
+    display: flex;
+    gap: 12px;
+    padding: 12px;
+    background-color: #fff;
+}
+
+.grid-item {
+    flex: 1;
+    height: 580px; 
+    background-color: #fbfbfd;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+    padding-top: 50px;
+}
+
+
+.item-content h1 {
+    font-size: 40px;
+    font-weight: 600;
+    margin-bottom: 0;
+    color: #1d1d1f;
+}
+
+.description {
+    font-size: 21px;
+    margin-top: 5px;
+    color: #1d1d1f;
+}
+
+
+.links {
+    margin-top: 15px;
+}
+
+.links a {
+    color: #06c;
+    text-decoration: none;
+    font-size: 19px;
+    margin: 0 15px;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+
+.item-image {
+    width: 100%;
+    margin-top: auto;
+}
+
+.item-image img {
+    width: 100%;
+    max-width: 450px; 
+    display: block;
+    margin: 0 auto;
+}
+
+.ipad-section {
+    background-color: #fafafa;
+}
